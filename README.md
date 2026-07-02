@@ -6,6 +6,12 @@
 
 ---
 
+## 📸 Dashboard Preview
+
+![Global Market Pulse Dashboard](./dashboard.png)
+
+---
+
 ## 📌 What is this project about?
 
 - 📈 Tracks and visualizes how different asset classes move **together or diverge** over time
